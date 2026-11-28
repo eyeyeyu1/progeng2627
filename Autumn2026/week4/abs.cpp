@@ -2,21 +2,24 @@
 
 #include <cmath>
 
-double power(int base, int exp){
 
-    if(exp==0){
-        return 1;
-    }else if(exp<0){
-        return 1.0/base*power(base, exp+1);
-    }
-    else{
-        return base*power(base, exp-1);
-    }
-}
 
-int main(){
-    std::cout<<power(2,-3)<<std::endl;
-}
+
+// double power(int base, int exp){
+
+//     if(exp==0){
+//         return 1;
+//     }else if(exp<0){
+//         return 1.0/base*power(base, exp+1);
+//     }
+//     else{
+//         return base*power(base, exp-1);
+//     }
+// }
+
+// int main(){
+//     std::cout<<power(2,-3)<<std::endl;
+// }
 
 
 
